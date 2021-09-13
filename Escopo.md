@@ -5,19 +5,19 @@
 
 ***
 
-### Escopo do problema 
+## Escopo do problema 
 > _(mapear quais são os problemas que o cliente possui. Como o seu software pode solucionar este problema de uma forma simples e prática?):_
 
 O sistema permite a gestão financeira e aplicabilidade da regra 50/30/20 
 ***
 
-### Perfil do seu cliente 
+## Perfil do seu cliente 
 > _(O cliente é uma empresa? Qual é o ramo da empresa? Quais os produtos ou serviços que a empresa gera?, ou, o cliente é um grupo de pessoas? Como estas pessoas se comportam?):_
 
 O cliente é uma empresa do setor de finanças que presta consultoria de gestão financeira para seus clientes 
 ***
 
-### Quais são os itens da product backlog que você consegue identificar nesta reunião para definição de escopo, liste-os 
+## Quais são os itens da product backlog que você consegue identificar nesta reunião para definição de escopo, liste-os 
 > _(lembre-se que estes itens irão compor a sua product backlog):_
 
 **Itens:**
