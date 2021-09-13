@@ -10,7 +10,7 @@
 ## 1.1 Escopo
 > Este artefato tem como objetivo caracterizar o escopo do processo. Aspectos inerentes ao mapeamento dos problemas do cliente são caracterizados neste artefato. Os principais pontos do software que podem se aplicados na solução dos problemas são descritos no documento de escopo.  Perfil do cliente e os itens da Product Backlog (requisitos funcionais) estão presentes neste documento.
 
-[<img src="http://www.enjoymaringa.com.br/admin82fe74cef4b31bd3e6af8a634942a9d6/elfinder/files/VER%20MAIS.png" alt="drawing" width="100"/>](https://github.com/Abel13/tcc/wiki/Escopo)
+[<img src="https://github.com/Abel13/tcc/blob/main/.github/wiki/button/read.svg" alt="read" width="150"/>](https://github.com/Abel13/tcc/wiki/Escopo)
 
 ## 1.2 Protótipo de Software
 > Neste artefato serão colecionadas as telas para acesso e manipulação de dados do software. É necessário inserir também as interfaces dos relatórios. Todos os arquivos inseridos devem estar no formato PNG. Importante: Aponte o nome do item do Product Backlog que representa a tela ou a interface de relatório.
@@ -19,7 +19,7 @@
 ## 1.3 Product Backlog
 > Este artefato é caracterizado como uma lista de funcionalidades que devem ser implementadas no software. Nesta lista você deve delimitar o código da funcionalidade, a descrição, a data da inserção e a data de seleção da funcionalidade para a Sprint Backlog. Perceba que a data de inserção só será preenchida quando a funcionalidade for selecionada.
 
-[<img src="http://www.enjoymaringa.com.br/admin82fe74cef4b31bd3e6af8a634942a9d6/elfinder/files/VER%20MAIS.png" alt="drawing" width="100"/>](https://github.com/Abel13/tcc/issues)
+[<img src="https://github.com/Abel13/tcc/blob/main/.github/wiki/button/read.svg" alt="read" width="150"/>](https://github.com/Abel13/tcc/issues)
 
 # 2 - Sprint
 **Objetivo:** Desenvolver um conjunto de itens selecionados a partir da Product Backlog. Duração de cada Sprint: 1 semana
