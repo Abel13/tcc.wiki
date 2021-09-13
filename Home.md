@@ -5,3 +5,6 @@
 
 ### [Protótipo de Software]()
 > Neste artefato serão colecionadas as telas para acesso e manipulação de dados do software. É necessário inserir também as interfaces dos relatórios. Todos os arquivos inseridos devem estar no formato PNG. Importante: Aponte o nome do item do Product Backlog que representa a tela ou a interface de relatório.
+
+***
+
