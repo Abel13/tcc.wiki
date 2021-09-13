@@ -56,6 +56,9 @@
 
 **Artefatos Gerados:** Produto, Ata. Todos estes artefatos devem ser armazenados no repositório do processo.
 
+## 3.1 Produto
+> Produto ou parte do produto em funcionamento – uma versão que possibilite o cliente obter um retorno sobre o investimento feito na compra do software.
+
 # 4 - Gestão
 
 **Objetivo:** Planejar, monitorar e controlar o desenvolvimento do produto.
@@ -65,3 +68,15 @@
 **Entrada:** Product Backlog
 
 **Artefatos Gerados:** Estrutura Analítica do Projeto, Cronograma, Planilha de Custo, Planilha de Controle. Todos estes artefatos devem ser armazenados no repositório do processo.
+
+## 4.1 Estrutura Analítica do Projeto
+> A Estrutura Analítica do Projeto é um organograma que tem como objetivo apresentar o escopo do projeto. No topo deste organograma você encontra o nome do projeto, logo abaixo você encontra as atividades e, posteriormente os pacotes de trabalho. Os pacotes de trabalho caracterizam formalmente todo o trabalho que será feito durante a execução do projeto.
+
+## 4.2 Cronograma
+> O cronograma sequencializará os pacotes de trabalho dentro de um espaço de tempo a ser determinado. O Scrum Solo sugere que você utilize o cronograma em um formato de diagrama de Gantt. No cronograma você pode apontar o responsável pela execução de uma atividade específica.
+
+## 4.3 Planilha de Custo
+> A planilha de custo irá mapear o custo efetivo que você tem durante a execução do projeto. Ao final do projeto você terá de forma consistente a visão do que foi orçado comparado com o realizado (custo e tempo real).
+
+## 4.4 Planilha de Controle
+> 
