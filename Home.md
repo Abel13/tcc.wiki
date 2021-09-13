@@ -17,5 +17,5 @@
 
 ***
 
-## [1.2 Protótipo de Software](https://github.com/Abel13/tcc/issues)
+## [1.3 Product Backlog](https://github.com/Abel13/tcc/issues)
 > Este artefato é caracterizado como uma lista de funcionalidades que devem ser implementadas no software. Nesta lista você deve delimitar o código da funcionalidade, a descrição, a data da inserção e a data de seleção da funcionalidade para a Sprint Backlog. Perceba que a data de inserção só será preenchida quando a funcionalidade for selecionada.
