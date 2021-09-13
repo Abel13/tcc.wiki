@@ -45,3 +45,23 @@
 
 ## 2.1 Planta de desenvolvimento
 > A planta de desenvolvimento tem como objetivo aglutinar os artefatos que foram utilizados na especificação das funcionalidades. O Scrum Solo sugere que sejam utilizados o caso de uso, o diagrama de sequencia, o diagrama de classes e o diagrama de entidade e relacionamento. Porém, de acordo com a especificidade do projeto, esta planta pode ser customizada.
+
+# 3 - Entrega
+
+**Objetivo:** Disponibilizar o produto para uso do cliente
+
+**Envolvidos:** Desenvolvedor, Orientador e Cliente.
+
+**Entrada:** Planta de desenvolvimento.
+
+**Artefatos Gerados:** Produto, Ata. Todos estes artefatos devem ser armazenados no repositório do processo.
+
+# 4 - Gestão
+
+**Objetivo:** Planejar, monitorar e controlar o desenvolvimento do produto.
+
+**Envolvidos:** Desenvolvedor, Orientador e Cliente.
+
+**Entrada:** Product Backlog
+
+**Artefatos Gerados:** Estrutura Analítica do Projeto, Cronograma, Planilha de Custo, Planilha de Controle. Todos estes artefatos devem ser armazenados no repositório do processo.
