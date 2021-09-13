@@ -30,17 +30,17 @@
 
 **Artefatos Gerados:** Sprint Backlog, Produto, Ata  e Planta de desenvolvimento. Todos estes artefatos devem ser armazenados no repositório do processo.
 
-## [2.1 Sprint Backlog]()
+## 2.1 Sprint Backlog
 > A Sprint Backlog armazena um conjunto de funcionalidades que devem ser implementadas durante a Sprint. O Scrum Solo sugere que a Sprint tenha a duração de uma semana. Na Sprint Backlog você deve armazenar o código da funcionalidade (utilize o mesmo código da Product Backlog) o link para acesso a planta de especificação da funcionalidade. A planta é caracterizada pelo caso de uso, diagrama de sequencia, diagrama de classes e diagrama de entidade e relacionamento. Importante: todos os diagramas devem se armazenado no repositório do processo. A data de inserção da funcionalidade na Sprint Backlog, o tempo (orçado ou previsto e realizado ou real) de construção, a data de validação e, por fim, se a funcionalidade é fruto de um retrabalho.
 
 
-## [2.2 Produto]()
+## 2.2 Produto
 > Produto ou parte do produto em funcionamento – uma versão que possibilite o cliente obter um retorno sobre o investimento feito na compra do software.
 
 
-## [2.1 Ata]()
+## 2.1 Ata
 > A ata tem como objetivo registrar a validação da implantação de uma funcionalidade. Ela é utilizada na Sprint e no Deployment. Na Sprint a funcionalidade é validada pelo Orientador. No Deployment a funcionalidade é validada pelo Cliente.
 
 
-## [2.1 Planta de desenvolvimento]()
+## 2.1 Planta de desenvolvimento
 > A planta de desenvolvimento tem como objetivo aglutinar os artefatos que foram utilizados na especificação das funcionalidades. O Scrum Solo sugere que sejam utilizados o caso de uso, o diagrama de sequencia, o diagrama de classes e o diagrama de entidade e relacionamento. Porém, de acordo com a especificidade do projeto, esta planta pode ser customizada.
