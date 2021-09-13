@@ -15,6 +15,7 @@
 ## 1.2 Protótipo de Software
 > Neste artefato serão colecionadas as telas para acesso e manipulação de dados do software. É necessário inserir também as interfaces dos relatórios. Todos os arquivos inseridos devem estar no formato PNG. Importante: Aponte o nome do item do Product Backlog que representa a tela ou a interface de relatório.
 
+[<img src="https://github.com/Abel13/tcc/blob/main/.github/wiki/button/read.svg" alt="read" width="150"/>](https://github.com/Abel13/tcc/wiki/Prot%C3%B3tipo)
 
 ## 1.3 Product Backlog
 > Este artefato é caracterizado como uma lista de funcionalidades que devem ser implementadas no software. Nesta lista você deve delimitar o código da funcionalidade, a descrição, a data da inserção e a data de seleção da funcionalidade para a Sprint Backlog. Perceba que a data de inserção só será preenchida quando a funcionalidade for selecionada.
