@@ -30,5 +30,3 @@ O cliente é uma empresa do setor de finanças que presta consultoria de gestão
 7. Gerar Relatórios e Gráficos 
 
 ***
-## Backlog
-https://github.com/Abel13/tcc/projects/3 
