@@ -79,5 +79,5 @@
 ## 4.3 Planilha de Custo
 > A planilha de custo irá mapear o custo efetivo que você tem durante a execução do projeto. Ao final do projeto você terá de forma consistente a visão do que foi orçado comparado com o realizado (custo e tempo real).
 
-## 4.4 Planilha de Controle
+## ~~4.4 Planilha de Controle~~
 > 
