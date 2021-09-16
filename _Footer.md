@@ -1,4 +1,4 @@
-## Trabalho de conclusão de curso
+## Trabalho de Conclusão de Curso
 | ALUNO | ORIENTADORA |
 |-|-|
 |Abel de Oliveira Dutra | Profª Dra. Adriana Herden |
