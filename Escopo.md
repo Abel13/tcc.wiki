@@ -30,3 +30,6 @@ O cliente é uma empresa do setor de finanças que presta consultoria de gestão
 7. Gerar Relatórios e Gráficos 
 
 ***
+
+[Cronograma](https://1drv.ms/u/s!Ai5Zwr2Nn8TTi6liiITw4DovySFIIw?e=hxrx1d)
+
