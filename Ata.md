@@ -1,4 +1,4 @@
-## Definições das SPRINTS
+# Definições das SPRINTS
 
 ## SPRINT 1
 > Criação de componentes básicos para a aplicação e tela de autenticação.
