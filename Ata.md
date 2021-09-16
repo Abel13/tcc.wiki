@@ -11,7 +11,11 @@
 
 ### ATIVIDADES
 [#70 - MER autenticação](https://github.com/Abel13/tcc/issues/70)
+
 [#31 - Criação da tela de login](https://github.com/Abel13/tcc/issues/31)
+
 [#32 - Testes unitários login](https://github.com/Abel13/tcc/issues/32)
+
 [#33 - API autenticação](https://github.com/Abel13/tcc/issues/33)
+
 [#34 - Integração login](https://github.com/Abel13/tcc/issues/34)
