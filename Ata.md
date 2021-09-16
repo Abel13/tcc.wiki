@@ -9,7 +9,7 @@
 | Sprint Planing | 18-09-2021 | Seleção do Sprint backlog | |
 | Sprint Review | 24-09-2021 | Reunião de análise do que foi desenvolvido na Sprint 1 | |
 
-### ATIVIDADES
+### Atividades
 - [#70 - MER autenticação](https://github.com/Abel13/tcc/issues/70)
 - [#31 - Criação da tela de login](https://github.com/Abel13/tcc/issues/31)
 - [#32 - Testes unitários login](https://github.com/Abel13/tcc/issues/32)
