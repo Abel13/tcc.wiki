@@ -31,5 +31,5 @@ O cliente é uma empresa do setor de finanças que presta consultoria de gestão
 
 ***
 
-Baixar arquivo do [Cronograma](https://1drv.ms/u/s!Ai5Zwr2Nn8TTi6liiITw4DovySFIIw?e=hxrx1d)
+Baixar arquivo do [Cronograma](https://1drv.ms/u/s!Ai5Zwr2Nn8TTi6liiITw4DovySFIIw?e=hxrx1d) (é necessário ter o MS Project instalado)
 
