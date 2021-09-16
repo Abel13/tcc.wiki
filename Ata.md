@@ -1,8 +1,10 @@
 # Definições das SPRINTS
+> Aqui serão definidos os artefatos, cerimônias e demais informações relevantes para cada sprint
 
 ## SPRINT 1
 > Criação de componentes básicos para a aplicação e tela de autenticação.
 
+### Cerimônias
 | Cerimônia | Data | Conteúdo | Observações |
 |-|-|-|-|
 | Grooming |  16-09-2021 | Planejamento de tempo das atividades do backlog e definições da Sprint 1 | |
