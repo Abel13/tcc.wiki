@@ -79,5 +79,7 @@
 ## 4.3 Planilha de Custo
 > A planilha de custo irá mapear o custo efetivo que você tem durante a execução do projeto. Ao final do projeto você terá de forma consistente a visão do que foi orçado comparado com o realizado (custo e tempo real).
 
+[<img src="https://github.com/Abel13/tcc/blob/main/.github/wiki/button/read.svg" alt="read" width="150"/>](https://github.com/Abel13/tcc/wiki/Planilha-de-custo)
+
 ## ~~4.4 Planilha de Controle~~
 > 
