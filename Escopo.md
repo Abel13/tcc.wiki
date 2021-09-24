@@ -32,5 +32,7 @@ O cliente é uma empresa do setor de finanças que presta consultoria de gestão
 
 ***
 
-Baixar arquivo do [Cronograma](https://1drv.ms/u/s!Ai5Zwr2Nn8TTi6liiITw4DovySFIIw?e=hxrx1d) (é necessário ter o MS Project instalado)
+
+Arquivo do cronograma (é necessário ter o **_MS Project_** instalado) <br/>
+[![Home](https://img.shields.io/static/v1?label=Download&message=Projeto.mpp&color=active&style=for-the-badge)](https://1drv.ms/u/s!Ai5Zwr2Nn8TTi6liiITw4DovySFIIw?e=hxrx1d)
 
