@@ -17,3 +17,17 @@
 - [#32 - Testes unitários login](https://github.com/Abel13/tcc/issues/32)
 - [#33 - API autenticação](https://github.com/Abel13/tcc/issues/33)
 - [#34 - Integração login](https://github.com/Abel13/tcc/issues/34)
+
+
+## SPRINT 2
+> Criação da tela de contas.
+
+### Cerimônias
+| Cerimônia | Data | Conteúdo | Observações |
+|-|-|-|-|
+| Grooming |  23-09-2021 | Planejamento de tempo das atividades do backlog e definições da Sprint 2 | |
+| Sprint Planing | 25-09-2021 | Seleção do Sprint backlog | |
+| Sprint Review | 01-10-2021 | Reunião de análise do que foi desenvolvido na Sprint 1 | |
+
+### Atividades
+// Serão definidas Sprint Planing
