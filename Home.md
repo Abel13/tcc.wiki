@@ -79,6 +79,9 @@
 ### 4.2 Cronograma
 > O cronograma sequencializará os pacotes de trabalho dentro de um espaço de tempo a ser determinado. O Scrum Solo sugere que você utilize o cronograma em um formato de diagrama de Gantt. No cronograma você pode apontar o responsável pela execução de uma atividade específica.
 
+Arquivo do cronograma (é necessário ter o **_MS Project_** instalado) <br/>
+[![Home](https://img.shields.io/static/v1?label=Download&message=Projeto.mpp&color=active&style=for-the-badge)](https://1drv.ms/u/s!Ai5Zwr2Nn8TTi6liiITw4DovySFIIw?e=hxrx1d)
+
 ### 4.3 Planilha de Custo
 > A planilha de custo irá mapear o custo efetivo que você tem durante a execução do projeto. Ao final do projeto você terá de forma consistente a visão do que foi orçado comparado com o realizado (custo e tempo real).
 
