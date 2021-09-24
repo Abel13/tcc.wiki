@@ -35,6 +35,8 @@
 ### 2.1 Sprint Backlog
 > A Sprint Backlog armazena um conjunto de funcionalidades que devem ser implementadas durante a Sprint. O Scrum Solo sugere que a Sprint tenha a duração de uma semana. Na Sprint Backlog você deve armazenar o código da funcionalidade (utilize o mesmo código da Product Backlog) o link para acesso a planta de especificação da funcionalidade. A planta é caracterizada pelo caso de uso, diagrama de sequencia, diagrama de classes e diagrama de entidade e relacionamento. Importante: todos os diagramas devem se armazenado no repositório do processo. A data de inserção da funcionalidade na Sprint Backlog, o tempo (orçado ou previsto e realizado ou real) de construção, a data de validação e, por fim, se a funcionalidade é fruto de um retrabalho.
 
+[<img src="https://github.com/Abel13/tcc/blob/main/.github/wiki/button/read.svg" alt="read" width="150"/>](https://github.com/Abel13/tcc/wiki/Sprint-Backlog)
+
 
 ### 2.2 Produto
 > Produto ou parte do produto em funcionamento – uma versão que possibilite o cliente obter um retorno sobre o investimento feito na compra do software.
