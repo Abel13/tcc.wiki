@@ -1,0 +1,8 @@
+# SPRINT 1
+| Código | Funcionalidade | Sprint Planing | Validação | Início | Fim | Tempo Orçado | Tempo Realizado | Retrabalho |
+|--------|----------------|--------|-----|----------------|-----------|--------------|-----------------|------------|
+| [#70](https://github.com/Abel13/tcc/issues/70) | MER autenticação | 18-09-2021 | 24-09-2021 | 18-09-2021 | 18-09-2021 | 4h | 1h | - |
+| [#31](https://github.com/Abel13/tcc/issues/31) | Criação da tela de login | 18-09-2021 | 24-09-2021 | 18-09-2021 | 19-09-2021 | 16h | 12h | - |
+| [#32](https://github.com/Abel13/tcc/issues/32) | Testes unitários login | 18-09-2021 | 24-09-2021 | 19-09-2021 | 20-09-2021 | 8h | 6h | - |
+| [#33](https://github.com/Abel13/tcc/issues/33) | API autenticação | 18-09-2021 | 24-09-2021 | 20-09-2021 | 22-09-2021 | 16h | 8h | - |
+| [#34](https://github.com/Abel13/tcc/issues/34) | Integração login | 18-09-2021 | 24-09-2021 | 23-09-2021 | 24-09-2021 | 8h | 8h | - |
