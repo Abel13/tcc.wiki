@@ -13,11 +13,13 @@
 | Sprint Review | 24-09-2021 | Reunião de análise do que foi desenvolvido na Sprint 1 | |
 
 ### Atividades
-- [#70 - MER autenticação](https://github.com/Abel13/tcc/issues/70)
-- [#31 - Criação da tela de login](https://github.com/Abel13/tcc/issues/31)
-- [#32 - Testes unitários login](https://github.com/Abel13/tcc/issues/32)
-- [#33 - API autenticação](https://github.com/Abel13/tcc/issues/33)
-- [#34 - Integração login](https://github.com/Abel13/tcc/issues/34)
+| Atividade | Validada pelo PO |
+|-|-|
+| [#70 - MER autenticação](https://github.com/Abel13/tcc/issues/70) | SIM |
+| [#31 - Criação da tela de login](https://github.com/Abel13/tcc/issues/31)| SIM |
+| [#32 - Testes unitários login](https://github.com/Abel13/tcc/issues/32)| SIM |
+| [#33 - API autenticação](https://github.com/Abel13/tcc/issues/33)| SIM |
+| [#34 - Integração login](https://github.com/Abel13/tcc/issues/34)| SIM |
 
 
 ## SPRINT 2
