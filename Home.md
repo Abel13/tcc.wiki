@@ -50,6 +50,8 @@
 ### 2.4 Planta de desenvolvimento
 > A planta de desenvolvimento tem como objetivo aglutinar os artefatos que foram utilizados na especificação das funcionalidades. O Scrum Solo sugere que sejam utilizados o caso de uso, o diagrama de sequencia, o diagrama de classes e o diagrama de entidade e relacionamento. Porém, de acordo com a especificidade do projeto, esta planta pode ser customizada.
 
+[<img src="https://github.com/Abel13/tcc/blob/main/.github/wiki/button/read.svg" alt="read" width="150"/>](https://github.com/Abel13/tcc/wiki/Planta-de-Desenvolvimento)
+
 ## 3 - Entrega
 
 **Objetivo:** Disponibilizar o produto para uso do cliente
