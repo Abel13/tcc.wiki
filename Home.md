@@ -78,6 +78,8 @@
 ### 4.1 Estrutura Analítica do Projeto
 > A Estrutura Analítica do Projeto é um organograma que tem como objetivo apresentar o escopo do projeto. No topo deste organograma você encontra o nome do projeto, logo abaixo você encontra as atividades e, posteriormente os pacotes de trabalho. Os pacotes de trabalho caracterizam formalmente todo o trabalho que será feito durante a execução do projeto.
 
+[<img src="https://github.com/Abel13/tcc/blob/main/.github/wiki/button/read.svg" alt="read" width="150"/>](https://github.com/Abel13/tcc/wiki/EAP)
+
 ### 4.2 Cronograma
 > O cronograma sequencializará os pacotes de trabalho dentro de um espaço de tempo a ser determinado. O Scrum Solo sugere que você utilize o cronograma em um formato de diagrama de Gantt. No cronograma você pode apontar o responsável pela execução de uma atividade específica.
 
