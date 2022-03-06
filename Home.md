@@ -21,7 +21,7 @@
 ### 1.3 Product Backlog
 > Este artefato é caracterizado como uma lista de funcionalidades que devem ser implementadas no software. Nesta lista você deve delimitar o código da funcionalidade, a descrição, a data da inserção e a data de seleção da funcionalidade para a Sprint Backlog. Perceba que a data de inserção só será preenchida quando a funcionalidade for selecionada.
 
-[<img src="https://github.com/Abel13/tcc/blob/main/.github/wiki/button/read.svg" alt="read" width="150"/>](https://github.com/Abel13/tcc/issues)
+[<img src="https://github.com/Abel13/tcc/blob/main/.github/wiki/button/read.svg" alt="read" width="150"/>](https://github.com/Abel13/tcc/issues?q=is%3Aissue+is%3Aclosed)
 
 ## 2 - Sprint
 **Objetivo:** Desenvolver um conjunto de itens selecionados a partir da Product Backlog. Duração de cada Sprint: 1 semana
